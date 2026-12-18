@@ -28,6 +28,7 @@ The library files remain on your computer. Lesehafen does not require Calibre.
 - Import EPUB, PDF, MOBI, AZW3 and TXT files into your library.
 - Create custom folders and nested folders such as Fantasy/Tolkien.
 - Browse books as cover cards and filter by folder.
+- Keep metadata search and actions on separate rows above the book cards.
 - Switch the interface between English and German and choose light or dark mode in **Settings**.
 - Search for metadata through the German National Library (DNB), Google Books and Open Library, or enter it manually. Double-click a book to edit its metadata and choose a custom cover.
 - Convert DRM-free EPUB files to MOBI or AZW3 with the bundled Epub3-Kindle converter.
