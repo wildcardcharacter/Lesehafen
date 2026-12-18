@@ -28,6 +28,7 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 - EPUB-, PDF-, MOBI-, AZW3- und TXT-Dateien in die Bibliothek aufnehmen.
 - Eigene Ordner und Unterordner anlegen, zum Beispiel Fantasy/Tolkien.
 - Bücher als Cover-Karten anzeigen und nach Ordner filtern.
+- Oberfläche über **Einstellungen** auf Englisch oder Deutsch sowie auf Hell oder Dunkel umstellen.
 - Metadaten über die Deutsche Nationalbibliothek (DNB), Google Books und Open Library suchen oder manuell eintragen. Mit einem Doppelklick auf ein Buch öffnest du die Metadaten und kannst ein eigenes Cover auswählen.
 - DRM-freie EPUB-Dateien mit dem mitgelieferten Epub3-Kindle-Konverter in MOBI oder AZW3 umwandeln.
 - EPUBs mit einem Klick in MOBI umwandeln und per USB auf ein Kindle senden.
@@ -38,6 +39,8 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 ## 📚 Bibliothek und Ordner
 
 Über **Speicherort wählen** legst du fest, wo Lesehafen deine Bibliothek speichert. Importierte Bücher werden in die Bibliothek kopiert. Metadaten liegen in library.json; heruntergeladene Covers liegen im Ordner covers.
+
+Über **Einstellungen** kannst du die Anzeigesprache (Deutsch oder Englisch) und das Design (Hell oder Dunkel) auswählen. Die Auswahl wird für den nächsten Start gespeichert.
 
 ### Eigene Ordner anlegen und Bücher sortieren
 
