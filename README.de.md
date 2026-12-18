@@ -1,0 +1,162 @@
+<div align="center">
+  <img src="assets/logo/lesehafen-icon.png" width="132" alt="Lesehafen-Symbol: ein offenes Buch unter einem Leuchtturm">
+  <h1>⚓ Lesehafen</h1>
+  <strong>Deine Bücher. Deine Ordnung. Dein Kindle.</strong><br>
+  Deine persönliche E-Book-Bibliothek für Windows mit eigenen Ordnern und Kindle-Export.
+  <p>
+    <img src="https://img.shields.io/badge/version-0.1.0-blue" alt="Version 0.1.0">
+    <img src="https://img.shields.io/badge/platform-Windows%2011-0078D4?logo=windows11&logoColor=white" alt="Windows 11">
+    <img src="https://img.shields.io/badge/PowerShell-5.1-5391FE?logo=powershell&logoColor=white" alt="PowerShell 5.1">
+    <img src="https://img.shields.io/badge/Konvertierung-MOBI%20%7C%20AZW3-2E8B57" alt="MOBI- und AZW3-Konvertierung">
+    <img src="https://img.shields.io/badge/Lizenz-MIT-green" alt="MIT-Lizenz">
+  </p>
+  <p>Sprache: <a href="README.de.md">Deutsch</a> · <a href="README.md">English</a></p>
+</div>
+
+---
+
+## ✨ Über Lesehafen
+
+Lesehafen ist deine persönliche E-Book-Bibliothek für Windows. Lege den Speicherort selbst fest, ordne deine Bücher in einer eigenen Ordnerstruktur, suche Metadaten im Internet und kopiere Kindle-fertige Dateien auf ein angeschlossenes Gerät.
+
+Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
+
+* * *
+
+## 🚀 Funktionen
+
+- EPUB-, PDF-, MOBI-, AZW3- und TXT-Dateien in die Bibliothek aufnehmen.
+- Eigene Ordner und Unterordner anlegen, zum Beispiel Fantasy/Tolkien.
+- Bücher als Cover-Karten anzeigen und nach Ordner filtern.
+- Metadaten über Google Books und Open Library suchen oder manuell eintragen.
+- DRM-freie EPUB-Dateien mit dem mitgelieferten Epub3-Kindle-Konverter in MOBI oder AZW3 umwandeln.
+- Ausgewählte Buchdateien per USB auf ein Kindle kopieren.
+- Das ursprüngliche EPUB bleibt beim Umwandeln erhalten.
+
+* * *
+
+## 📚 Bibliothek und Ordner
+
+Über **Speicherort wählen** legst du fest, wo Lesehafen deine Bibliothek speichert. Importierte Bücher werden in die Bibliothek kopiert. Metadaten liegen in library.json; heruntergeladene Covers liegen im Ordner covers.
+
+### Eigene Ordner anlegen und Bücher sortieren
+
+1. Klicke auf **Ordner anlegen** und gib einen Ordnernamen ein. Für Unterordner verwende einen Schrägstrich, zum Beispiel Fantasy/Tolkien.
+2. Klicke auf die Buchkarte, die du verschieben möchtest.
+3. Klicke auf **In Ordner verschieben**.
+4. Gib im Dialog den Namen eines vorhandenen Ordners exakt ein und bestätige.
+5. Über den Ordnerfilter oberhalb der Buchkarten kannst du den Ordner anzeigen.
+
+Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Ort verschoben. Liegt die Quelldatei außerhalb der Bibliothek, kopiert Lesehafen sie in die Bibliothek und lässt die Originaldatei am bisherigen Ort.
+
+* * *
+
+## 📲 Umwandeln und auf Kindle kopieren
+
+1. Wähle ein EPUB in der Buchansicht aus.
+2. Wähle im Formatfeld **MOBI** oder **AZW3**.
+3. Klicke auf **Umwandeln**. Die konvertierte Datei wird als zusätzliches Buch in derselben Bibliothek gespeichert; das EPUB bleibt unverändert.
+4. Wähle den neuen MOBI- oder AZW3-Eintrag aus und klicke auf **Auf Kindle kopieren**.
+
+Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Lesehafen kopiert die ausgewählte Datei in den Dokumente-Ordner des Geräts.
+
+### Grenzen der Konvertierung
+
+Der mitgelieferte Epub3-Kindle-Konverter verarbeitet EPUB als Eingabe und erzeugt MOBI oder AZW3. Er unterstützt einen dokumentierten Teil der EPUB-Funktionen, aber nicht jede EPUB-Datei und nicht alle Sonderfunktionen. DRM-geschützte Bücher lassen sich damit nicht umwandeln. Kindle-Modelle vor dem Kindle Touch (4. Generation) liegen außerhalb des unterstützten Bereichs. Das MOBI-Ergebnis enthält nur eine minimale Kompatibilitätsschicht für ältere Geräte und ist kein vollständiges MOBI7 für sehr alte Kindles. Buchcover im Inhalt werden unterstützt. Miniaturbilder in der Kindle-Bibliothek unterstützt das Projekt für MOBI, nicht für AZW3.
+
+Details stehen in den [Kompatibilitätshinweisen von Epub3-Kindle](https://github.com/cbz-tools/Epub3-Kindle#limitations).
+
+* * *
+
+## 🌐 Metadatensuche
+
+Die Suche fragt zuerst Google Books und nutzt Open Library als Ersatz. Gib Titel, Autor oder ISBN in das Suchfeld ein. Titel, Autor, ISBN, Erscheinungsjahr und Beschreibung kannst du auch manuell bearbeiten.
+
+Für die Online-Suche ist eine Internetverbindung erforderlich. Die Anbieter können Anfragen begrenzen oder keinen Treffer für ein Buch haben. Die manuelle Eingabe bleibt verfügbar.
+
+* * *
+
+## 🔐 Lokale Daten und Datenschutz
+
+Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an Google Books oder Open Library gesendet. Die ausgewählte Buchdatei wird erst kopiert, wenn du **Auf Kindle kopieren** verwendest.
+
+Der Standardordner ist Dokumente/Lesehafen. Der gewählte Speicherort wird unter %APPDATA%/Lesehafen/settings.json gespeichert.
+
+* * *
+
+## 🧰 Voraussetzungen
+
+- Windows 11
+- Windows PowerShell 5.1
+- Für den direkten Transfer: per USB angeschlossenes Kindle, das Windows als Wechsellaufwerk erkennt
+
+Calibre und zusätzliche PowerShell-Module werden nicht benötigt.
+
+* * *
+
+## 🚀 Lesehafen starten
+
+1. Lade das Repository vollständig herunter oder klone es. Der Ordner tools muss neben Lesehafen.ps1 erhalten bleiben.
+2. Starte Start-Lesehafen.bat per Doppelklick oder führe diesen Befehl in PowerShell aus:
+
+       powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Lesehafen.ps1
+
+3. Beim ersten Start legt Lesehafen Dokumente/Lesehafen an. Über **Speicherort wählen** kannst du einen anderen Ordner festlegen.
+
+* * *
+
+## 📁 Projektstruktur
+
+    Lesehafen/
+    ├── assets/logo/lesehafen-icon.png
+    ├── tools/epub3-kindle.exe
+    ├── Lesehafen.ps1
+    ├── Start-Lesehafen.bat
+    ├── README.md
+    ├── README.de.md
+    ├── THIRD_PARTY_NOTICES.md
+    └── LICENSE
+
+* * *
+
+## 🧩 Technologie
+
+| Komponente | Technologie |
+|---|---|
+| Sprache und Oberfläche | PowerShell 5.1, Windows Forms |
+| E-Book-Konvertierung | Epub3-Kindle 0.5.4, mitgelieferte Windows-x64-Version |
+| Metadaten | Google Books API, Open Library API |
+| Plattform | Windows 11 |
+| Lizenz | MIT |
+
+* * *
+
+## 📌 Entwicklungsstand
+
+Lesehafen ist ein früher Prototyp. Bibliotheksverwaltung, Metadatensuche und Konvertierung werden weiterentwickelt. Prüfe Konvertierungsergebnisse mit deinem Kindle-Modell und typischen EPUB-Dateien.
+
+* * *
+
+## 📄 Lizenz
+
+Lesehafen wird unter der **MIT-Lizenz** veröffentlicht. Den vollständigen Text findest du in [LICENSE](https://github.com/wildcardcharacter/Lesehafen/blob/main/LICENSE).
+
+Der enthaltene Epub3-Kindle-Konverter steht ebenfalls unter MIT-Lizenz. Lizenz- und Drittanbieterhinweise liegen im tools-Ordner und sind in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) zusammengefasst.
+
+* * *
+
+## 🔗 Links
+
+- 🌐 **Website:** [wildcardcharacter.github.io](https://wildcardcharacter.github.io)
+- 💻 **GitHub:** [wildcardcharacter/Lesehafen](https://github.com/wildcardcharacter/Lesehafen)
+- ☕ **Support:** [buymeacoffee.com/wildcardcharacter](https://buymeacoffee.com/wildcardcharacter)
+
+* * *
+
+### ⚓ Lesehafen
+
+**Deine Bücher. Deine Ordnung. Dein Kindle.**
+
+Mit ❤️ und PowerShell für Windows 11 entwickelt 🪟
+
+© 2026 Markus
