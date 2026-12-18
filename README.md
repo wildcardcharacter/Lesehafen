@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="assets/logo/lesehafen-icon.png" width="132" alt="Lesehafen icon: an open book beneath a lighthouse">
   <h1>⚓ Lesehafen</h1>
   <strong>Your books. Your shelves. Your Kindle.</strong><br>
@@ -62,7 +62,7 @@ The converter is included in the repository as a standalone Windows executable. 
 
 ### Conversion limits
 
-The bundled Epub3-Kindle converter supports EPUB input and MOBI or AZW3 output within its documented EPUB feature set. It does not convert DRM-protected books and does not support every EPUB feature. Kindle models earlier than Kindle Touch (4th generation) are outside its supported range. Its MOBI output contains only a minimal legacy compatibility layer; it is not a full MOBI7 file for very old devices. In-book covers are supported. Kindle library thumbnail support is documented for MOBI, not AZW3.
+The bundled Epub3-Kindle converter supports EPUB input and MOBI or AZW3 output within its documented EPUB feature set. It does not convert DRM-protected books and does not support every EPUB feature. Kindle models earlier than Kindle Touch (4th generation) are outside its supported range. The MOBI output includes newer KF8 reading content plus a limited compatibility layer for older Kindles. This does not mean it only works on old devices: the project supports Kindles from the Kindle Touch (4th generation) onward, which includes the 11th and 12th generations. Actual rendering also depends on the EPUB file and device firmware. In-book covers are supported. The project documents Kindle library cover thumbnails for MOBI, not AZW3.
 
 See the [Epub3-Kindle compatibility notes](https://github.com/cbz-tools/Epub3-Kindle#limitations) for details.
 

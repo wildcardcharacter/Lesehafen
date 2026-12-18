@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <img src="assets/logo/lesehafen-icon.png" width="132" alt="Lesehafen-Symbol: ein offenes Buch unter einem Leuchtturm">
   <h1>⚓ Lesehafen</h1>
   <strong>Deine Bücher. Deine Ordnung. Dein Kindle.</strong><br>
@@ -62,7 +62,7 @@ Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Cali
 
 ### Grenzen der Konvertierung
 
-Der mitgelieferte Epub3-Kindle-Konverter verarbeitet EPUB als Eingabe und erzeugt MOBI oder AZW3. Er unterstützt einen dokumentierten Teil der EPUB-Funktionen, aber nicht jede EPUB-Datei und nicht alle Sonderfunktionen. DRM-geschützte Bücher lassen sich damit nicht umwandeln. Kindle-Modelle vor dem Kindle Touch (4. Generation) liegen außerhalb des unterstützten Bereichs. Das MOBI-Ergebnis enthält nur eine minimale Kompatibilitätsschicht für ältere Geräte und ist kein vollständiges MOBI7 für sehr alte Kindles. Buchcover im Inhalt werden unterstützt. Miniaturbilder in der Kindle-Bibliothek unterstützt das Projekt für MOBI, nicht für AZW3.
+Der mitgelieferte Epub3-Kindle-Konverter verarbeitet EPUB als Eingabe und erzeugt MOBI oder AZW3. Er unterstützt einen dokumentierten Teil der EPUB-Funktionen, aber nicht jede EPUB-Datei und nicht alle Sonderfunktionen. DRM-geschützte Bücher lassen sich damit nicht umwandeln. Kindle-Modelle vor dem Kindle Touch (4. Generation) liegen außerhalb des unterstützten Bereichs. Das erzeugte MOBI enthält neben dem neueren KF8-Leseinhalt eine begrenzte Kompatibilitätsschicht für ältere Kindles. Das bedeutet nicht, dass es nur auf alten Geräten funktioniert: Laut Projekt werden Kindle ab dem Kindle Touch (4. Generation) unterstützt; die 11. und 12. Generation liegen innerhalb dieses Bereichs. Die tatsächliche Darstellung hängt auch von der EPUB-Datei und der Firmware ab. Buchcover im Buch werden unterstützt. Cover-Miniaturen in der Kindle-Bibliothek unterstützt das Projekt für MOBI, nicht für AZW3.
 
 Details stehen in den [Kompatibilitätshinweisen von Epub3-Kindle](https://github.com/cbz-tools/Epub3-Kindle#limitations).
 
