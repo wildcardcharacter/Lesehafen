@@ -1,0 +1,21 @@
+# Windows / development
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Build output and scratch files
+dist/
+work/
+*.log
+*.tmp
+
+# Personal library data and book files
+library.json
+covers/
+*.epub
+*.mobi
+*.azw3
+*.pdf
