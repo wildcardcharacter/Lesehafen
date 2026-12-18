@@ -28,9 +28,9 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 - EPUB-, PDF-, MOBI-, AZW3- und TXT-Dateien in die Bibliothek aufnehmen.
 - Eigene Ordner und Unterordner anlegen, zum Beispiel Fantasy/Tolkien.
 - Bücher als Cover-Karten anzeigen und nach Ordner filtern.
-- Metadaten über die Deutsche Nationalbibliothek (DNB), Google Books und Open Library suchen oder manuell eintragen.
+- Metadaten über die Deutsche Nationalbibliothek (DNB), Google Books und Open Library suchen oder manuell eintragen. Mit einem Doppelklick auf ein Buch öffnest du die Metadaten und kannst ein eigenes Cover auswählen.
 - DRM-freie EPUB-Dateien mit dem mitgelieferten Epub3-Kindle-Konverter in MOBI oder AZW3 umwandeln.
-- Ausgewählte Buchdateien per USB auf ein Kindle kopieren.
+- EPUBs mit einem Klick in MOBI umwandeln und per USB auf ein Kindle senden.
 - Das ursprüngliche EPUB bleibt beim Umwandeln erhalten.
 
 * * *
@@ -57,7 +57,7 @@ Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Or
 
 1. Wähle ein EPUB in der Buchansicht aus.
 2. Für eine Datei ohne Kindle-Transfer wähle **MOBI** oder **AZW3** und klicke auf **Umwandeln**. Die Datei wird neben dem EPUB in der Bibliothek gespeichert, aber nicht als zusätzlicher Bucheintrag angezeigt.
-3. Für den direkten Transfer schließe dein Kindle per USB an und klicke auf **In MOBI umwandeln & ans Kindle senden**. Lesehafen zeigt den Fortschritt an und meldet den erfolgreichen Transfer.
+3. Für den direkten Transfer schließe dein Kindle per USB an und klicke auf **MOBI erstellen & senden**. Lesehafen zeigt den Fortschritt an und meldet den erfolgreichen Transfer.
 
 Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Lesehafen kopiert die MOBI-Datei in den Dokumente-Ordner des Geräts.
 
@@ -79,7 +79,7 @@ Für die Online-Suche ist eine Internetverbindung erforderlich. Die Anbieter kö
 
 ## 🔐 Lokale Daten und Datenschutz
 
-Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an die Deutsche Nationalbibliothek, Google Books oder Open Library gesendet. Die ausgewählte Buchdatei wird erst kopiert, wenn du **Auf Kindle kopieren** verwendest.
+Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an die Deutsche Nationalbibliothek, Google Books oder Open Library gesendet. Das ausgewählte EPUB wird erst bei **MOBI erstellen & senden** umgewandelt und auf das Kindle kopiert.
 
 Der Standardordner ist Dokumente/Lesehafen. Der gewählte Speicherort wird unter %APPDATA%/Lesehafen/settings.json gespeichert.
 
