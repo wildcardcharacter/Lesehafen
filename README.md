@@ -57,7 +57,7 @@ When a book already lives inside the Lesehafen library, moving it updates its lo
 
 1. Select an EPUB book.
 2. To create a file without transferring it, choose **MOBI** or **AZW3** and click **Convert**. The converted file is saved beside the EPUB in the library, without adding another book card.
-3. To transfer directly, connect your Kindle by USB and click **MOBI erstellen & senden**. Lesehafen shows progress and confirms when the transfer is complete.
+3. To transfer directly, connect your Kindle by USB and click **Mobi erstellen und an Kindle senden**. Lesehafen shows progress and confirms when the transfer is complete.
 
 The converter is included in the repository as a standalone Windows executable. Calibre does not need to be installed. For USB transfer, connect the Kindle so Windows recognizes it as a removable drive. Lesehafen copies the selected file into the device's documents folder.
 
@@ -79,7 +79,7 @@ An internet connection is required for online lookup. The providers may limit re
 
 ## 🔐 Local Data and Privacy
 
-Book files and the library database stay in the library location you choose. Online metadata searches send the search text to the German National Library, Google Books or Open Library. The selected EPUB is converted and copied to the Kindle only when you use **MOBI erstellen & senden**.
+Book files and the library database stay in the library location you choose. Online metadata searches send the search text to the German National Library, Google Books or Open Library. The selected EPUB is converted and copied to the Kindle only when you use **Mobi erstellen und an Kindle senden**.
 
 The default library folder is Documents/Lesehafen. The selected path is saved in %APPDATA%/Lesehafen/settings.json.
 
