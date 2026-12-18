@@ -28,7 +28,7 @@ The library files remain on your computer. Lesehafen does not require Calibre.
 - Import EPUB, PDF, MOBI, AZW3 and TXT files into your library.
 - Create custom folders and nested folders such as Fantasy/Tolkien.
 - Browse books as cover cards and filter by folder.
-- Search for metadata through Google Books and Open Library, or enter it manually.
+- Search for metadata through the German National Library (DNB), Google Books and Open Library, or enter it manually.
 - Convert DRM-free EPUB files to MOBI or AZW3 with the bundled Epub3-Kindle converter.
 - Copy a selected book file to a Kindle connected over USB.
 - Keep the original EPUB when creating a converted copy.
@@ -44,8 +44,10 @@ Choose where the library lives with **Choose library location**. Lesehafen copie
 1. Click **Create folder** and enter a folder name. Use a slash for a nested folder, for example Fantasy/Tolkien.
 2. Select a book card.
 3. Click **Move to folder**.
-4. Enter the exact name of an existing folder in the dialog and confirm.
+4. Choose the destination folder from the list and confirm.
 5. Use the folder filter above the book cards to view that folder.
+
+To remove multiple books, tick their checkboxes on the book cards and click **Remove**. The book files remain in the library.
 
 When a book already lives inside the Lesehafen library, moving it updates its location there. If its source file is outside the library, Lesehafen copies it into the library and leaves the original in place.
 
@@ -54,9 +56,8 @@ When a book already lives inside the Lesehafen library, moving it updates its lo
 ## 📲 Convert and Copy to Kindle
 
 1. Select an EPUB book.
-2. Choose **MOBI** or **AZW3** in the format selector.
-3. Click **Convert**. Lesehafen adds the converted file as another book in the same library; the EPUB remains unchanged.
-4. Select the new MOBI or AZW3 book and click **Copy to Kindle**.
+2. To create a file without transferring it, choose **MOBI** or **AZW3** and click **Convert**. The converted file is saved beside the EPUB in the library, without adding another book card.
+3. To transfer directly, connect your Kindle by USB and click **Convert to MOBI & Send to Kindle**. Lesehafen shows progress and confirms when the transfer is complete.
 
 The converter is included in the repository as a standalone Windows executable. Calibre does not need to be installed. For USB transfer, connect the Kindle so Windows recognizes it as a removable drive. Lesehafen copies the selected file into the device's documents folder.
 
@@ -70,7 +71,7 @@ See the [Epub3-Kindle compatibility notes](https://github.com/cbz-tools/Epub3-Ki
 
 ## 🌐 Metadata Search
 
-Metadata lookup uses Google Books first and Open Library as a fallback. Enter a title, author or ISBN in the search field. You can also edit title, author, ISBN, year and description yourself.
+Metadata lookup uses the German National Library first, followed by Open Library and Google Books. ISBNs are queried directly, so lookup does not depend only on Google's occasionally exhausted request quota (HTTP 429). Enter a title, author or ISBN in the search field. You can also edit title, author, ISBN, year and description yourself.
 
 An internet connection is required for online lookup. The providers may limit requests or have no match for a particular book; manual editing remains available.
 
@@ -78,7 +79,7 @@ An internet connection is required for online lookup. The providers may limit re
 
 ## 🔐 Local Data and Privacy
 
-Book files and the library database stay in the library location you choose. Online metadata searches send the search text to Google Books or Open Library. The selected book file is copied to the Kindle only when you use **Copy to Kindle**.
+Book files and the library database stay in the library location you choose. Online metadata searches send the search text to the German National Library, Google Books or Open Library. The selected book file is copied to the Kindle only when you use **Copy to Kindle**.
 
 The default library folder is Documents/Lesehafen. The selected path is saved in %APPDATA%/Lesehafen/settings.json.
 
@@ -125,7 +126,7 @@ No separate Calibre installation or PowerShell modules are required.
 |---|---|
 | Language and interface | PowerShell 5.1, Windows Forms |
 | Ebook conversion | Epub3-Kindle 0.5.4, bundled Windows x64 build |
-| Metadata | Google Books API, Open Library API |
+| Metadata | DNB SRU, Google Books API, Open Library API |
 | Platform | Windows 11 |
 | License | MIT |
 

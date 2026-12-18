@@ -28,7 +28,7 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 - EPUB-, PDF-, MOBI-, AZW3- und TXT-Dateien in die Bibliothek aufnehmen.
 - Eigene Ordner und Unterordner anlegen, zum Beispiel Fantasy/Tolkien.
 - Bücher als Cover-Karten anzeigen und nach Ordner filtern.
-- Metadaten über Google Books und Open Library suchen oder manuell eintragen.
+- Metadaten über die Deutsche Nationalbibliothek (DNB), Google Books und Open Library suchen oder manuell eintragen.
 - DRM-freie EPUB-Dateien mit dem mitgelieferten Epub3-Kindle-Konverter in MOBI oder AZW3 umwandeln.
 - Ausgewählte Buchdateien per USB auf ein Kindle kopieren.
 - Das ursprüngliche EPUB bleibt beim Umwandeln erhalten.
@@ -44,8 +44,10 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 1. Klicke auf **Ordner anlegen** und gib einen Ordnernamen ein. Für Unterordner verwende einen Schrägstrich, zum Beispiel Fantasy/Tolkien.
 2. Klicke auf die Buchkarte, die du verschieben möchtest.
 3. Klicke auf **In Ordner verschieben**.
-4. Gib im Dialog den Namen eines vorhandenen Ordners exakt ein und bestätige.
+4. Wähle den Zielordner aus der Liste und bestätige.
 5. Über den Ordnerfilter oberhalb der Buchkarten kannst du den Ordner anzeigen.
+
+Zum Entfernen mehrerer Bücher markiere die Kästchen auf den Buchkarten und klicke auf **Entfernen**. Die Buchdateien bleiben in der Bibliothek erhalten.
 
 Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Ort verschoben. Liegt die Quelldatei außerhalb der Bibliothek, kopiert Lesehafen sie in die Bibliothek und lässt die Originaldatei am bisherigen Ort.
 
@@ -54,11 +56,10 @@ Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Or
 ## 📲 Umwandeln und auf Kindle kopieren
 
 1. Wähle ein EPUB in der Buchansicht aus.
-2. Wähle im Formatfeld **MOBI** oder **AZW3**.
-3. Klicke auf **Umwandeln**. Die konvertierte Datei wird als zusätzliches Buch in derselben Bibliothek gespeichert; das EPUB bleibt unverändert.
-4. Wähle den neuen MOBI- oder AZW3-Eintrag aus und klicke auf **Auf Kindle kopieren**.
+2. Für eine Datei ohne Kindle-Transfer wähle **MOBI** oder **AZW3** und klicke auf **Umwandeln**. Die Datei wird neben dem EPUB in der Bibliothek gespeichert, aber nicht als zusätzlicher Bucheintrag angezeigt.
+3. Für den direkten Transfer schließe dein Kindle per USB an und klicke auf **In MOBI umwandeln & ans Kindle senden**. Lesehafen zeigt den Fortschritt an und meldet den erfolgreichen Transfer.
 
-Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Lesehafen kopiert die ausgewählte Datei in den Dokumente-Ordner des Geräts.
+Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Lesehafen kopiert die MOBI-Datei in den Dokumente-Ordner des Geräts.
 
 ### Grenzen der Konvertierung
 
@@ -70,7 +71,7 @@ Details stehen in den [Kompatibilitätshinweisen von Epub3-Kindle](https://githu
 
 ## 🌐 Metadatensuche
 
-Die Suche fragt zuerst Google Books und nutzt Open Library als Ersatz. Gib Titel, Autor oder ISBN in das Suchfeld ein. Titel, Autor, ISBN, Erscheinungsjahr und Beschreibung kannst du auch manuell bearbeiten.
+Die Suche fragt zuerst die Deutsche Nationalbibliothek ab und nutzt Open Library sowie Google Books als weitere Quellen. Bei einer ISBN-Suche wird die ISBN direkt abgefragt; dadurch hängt die Suche nicht allein von Googles gelegentlich ausgeschöpftem Anfragekontingent (HTTP 429) ab. Gib Titel, Autor oder ISBN in das Suchfeld ein. Titel, Autor, ISBN, Erscheinungsjahr und Beschreibung kannst du auch manuell bearbeiten.
 
 Für die Online-Suche ist eine Internetverbindung erforderlich. Die Anbieter können Anfragen begrenzen oder keinen Treffer für ein Buch haben. Die manuelle Eingabe bleibt verfügbar.
 
@@ -78,7 +79,7 @@ Für die Online-Suche ist eine Internetverbindung erforderlich. Die Anbieter kö
 
 ## 🔐 Lokale Daten und Datenschutz
 
-Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an Google Books oder Open Library gesendet. Die ausgewählte Buchdatei wird erst kopiert, wenn du **Auf Kindle kopieren** verwendest.
+Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an die Deutsche Nationalbibliothek, Google Books oder Open Library gesendet. Die ausgewählte Buchdatei wird erst kopiert, wenn du **Auf Kindle kopieren** verwendest.
 
 Der Standardordner ist Dokumente/Lesehafen. Der gewählte Speicherort wird unter %APPDATA%/Lesehafen/settings.json gespeichert.
 
@@ -125,7 +126,7 @@ Calibre und zusätzliche PowerShell-Module werden nicht benötigt.
 |---|---|
 | Sprache und Oberfläche | PowerShell 5.1, Windows Forms |
 | E-Book-Konvertierung | Epub3-Kindle 0.5.4, mitgelieferte Windows-x64-Version |
-| Metadaten | Google Books API, Open Library API |
+| Metadaten | DNB SRU, Google Books API, Open Library API |
 | Plattform | Windows 11 |
 | Lizenz | MIT |
 
