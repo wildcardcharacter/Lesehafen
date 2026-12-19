@@ -1,6 +1,6 @@
-﻿<div align="center">
-  <img src="assets/logo/lesehafen-icon.png" width="132" alt="Lesehafen-Symbol: ein offenes Buch unter einem Leuchtturm">
-  <h1>⚓ Lesehafen</h1>
+<div align="center">
+  <img src="assets/logo/luma-icon.png" width="132" alt="Luma-Symbol: ein offenes Buch mit einem Lichtstrahl">
+  <h1>Luma</h1>
   <strong>Deine Bücher. Deine Ordnung. Dein Kindle.</strong><br>
   Deine persönliche E-Book-Bibliothek für Windows mit eigenen Ordnern und Kindle-Export.
   <p>
@@ -15,9 +15,9 @@
 
 ---
 
-## ✨ Über Lesehafen
+## ✨ Über Luma
 
-Lesehafen ist deine persönliche E-Book-Bibliothek für Windows. Lege den Speicherort selbst fest, ordne deine Bücher in einer eigenen Ordnerstruktur, suche Metadaten im Internet und kopiere Kindle-fertige Dateien auf ein angeschlossenes Gerät.
+Luma ist deine persönliche E-Book-Bibliothek für Windows. Lege den Speicherort selbst fest, ordne deine Bücher in einer eigenen Ordnerstruktur, suche Metadaten im Internet und kopiere Kindle-fertige Dateien auf ein angeschlossenes Gerät.
 
 Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 
@@ -39,7 +39,7 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 
 ## 📚 Bibliothek und Ordner
 
-Über **Speicherort wählen** legst du fest, wo Lesehafen deine Bibliothek speichert. Importierte Bücher werden in die Bibliothek kopiert. Metadaten liegen in library.json; heruntergeladene Covers liegen im Ordner covers.
+Über **Speicherort wählen** legst du fest, wo Luma deine Bibliothek speichert. Importierte Bücher werden in die Bibliothek kopiert. Metadaten liegen in library.json; heruntergeladene Covers liegen im Ordner covers.
 
 Über **Einstellungen** kannst du die Anzeigesprache (Deutsch oder Englisch) und das Design (Hell oder Dunkel) auswählen. Die Auswahl wird für den nächsten Start gespeichert.
 
@@ -53,7 +53,7 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 
 Zum Entfernen mehrerer Bücher markiere die Kästchen auf den Buchkarten und klicke auf **Entfernen**. Die Buchdateien bleiben in der Bibliothek erhalten.
 
-Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Ort verschoben. Liegt die Quelldatei außerhalb der Bibliothek, kopiert Lesehafen sie in die Bibliothek und lässt die Originaldatei am bisherigen Ort.
+Liegt ein Buch bereits in der Luma-Bibliothek, wird es dort an den neuen Ort verschoben. Liegt die Quelldatei außerhalb der Bibliothek, kopiert Luma sie in die Bibliothek und lässt die Originaldatei am bisherigen Ort.
 
 * * *
 
@@ -61,9 +61,9 @@ Liegt ein Buch bereits in der Lesehafen-Bibliothek, wird es dort an den neuen Or
 
 1. Wähle ein EPUB in der Buchansicht aus.
 2. Für eine Datei ohne Kindle-Transfer wähle **MOBI** oder **AZW3** und klicke auf **Umwandeln**. Die Datei wird neben dem EPUB in der Bibliothek gespeichert, aber nicht als zusätzlicher Bucheintrag angezeigt.
-3. Für den direkten Transfer schließe dein Kindle per USB an und klicke auf **Mobi erstellen und an Kindle senden**. Lesehafen zeigt den Fortschritt an und meldet den erfolgreichen Transfer.
+3. Für den direkten Transfer schließe dein Kindle per USB an und klicke auf **Mobi erstellen und an Kindle senden**. Luma zeigt den Fortschritt an und meldet den erfolgreichen Transfer.
 
-Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Lesehafen kopiert die MOBI-Datei in den Dokumente-Ordner des Geräts.
+Der Konverter ist als eigenständige Windows-Datei im Repository enthalten. Calibre muss nicht installiert sein. Für den USB-Transfer muss Windows das angeschlossene Kindle als Wechsellaufwerk erkennen. Luma kopiert die MOBI-Datei in den Dokumente-Ordner des Geräts.
 
 ### Grenzen der Konvertierung
 
@@ -85,7 +85,7 @@ Für die Online-Suche ist eine Internetverbindung erforderlich. Die Anbieter kö
 
 Bücher und Bibliotheksdaten bleiben im ausgewählten Speicherort. Bei einer Online-Metadatensuche wird der Suchtext an die Deutsche Nationalbibliothek, Google Books oder Open Library gesendet. Das ausgewählte EPUB wird erst bei **Mobi erstellen und an Kindle senden** umgewandelt und auf das Kindle kopiert.
 
-Der Standardordner ist Dokumente/Lesehafen. Der gewählte Speicherort wird unter %APPDATA%/Lesehafen/settings.json gespeichert.
+Der Standardordner ist Dokumente/Luma. Der gewählte Speicherort wird unter %APPDATA%/Luma/settings.json gespeichert.
 
 * * *
 
@@ -99,24 +99,27 @@ Calibre und zusätzliche PowerShell-Module werden nicht benötigt.
 
 * * *
 
-## 🚀 Lesehafen starten
+## 🚀 Luma starten
 
-1. Lade das Repository vollständig herunter oder klone es. Der Ordner tools muss neben Lesehafen.ps1 erhalten bleiben.
-2. Starte Start-Lesehafen.bat per Doppelklick oder führe diesen Befehl in PowerShell aus:
+1. Lade das Repository vollständig herunter oder klone es. Der Ordner tools muss neben Luma.ps1 erhalten bleiben.
+2. Starte Start-Luma.bat per Doppelklick oder führe diesen Befehl in PowerShell aus:
 
-       powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Lesehafen.ps1
+       powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Luma.ps1
 
-3. Beim ersten Start legt Lesehafen Dokumente/Lesehafen an. Über **Speicherort wählen** kannst du einen anderen Ordner festlegen.
+3. Beim ersten Start legt Luma Dokumente/Luma an. Über **Speicherort wählen** kannst du einen anderen Ordner festlegen.
 
 * * *
 
 ## 📁 Projektstruktur
 
-    Lesehafen/
-    ├── assets/logo/lesehafen-icon.png
+    Luma/
+    ├── assets/
+    │   └── logo/
+    │       ├── luma-icon.png
+    │       └── luma-icon.ico
     ├── tools/epub3-kindle.exe
-    ├── Lesehafen.ps1
-    ├── Start-Lesehafen.bat
+    ├── Luma.ps1
+    ├── Start-Luma.bat
     ├── README.md
     ├── README.de.md
     ├── THIRD_PARTY_NOTICES.md
@@ -138,13 +141,13 @@ Calibre und zusätzliche PowerShell-Module werden nicht benötigt.
 
 ## 📌 Entwicklungsstand
 
-Lesehafen ist ein früher Prototyp. Bibliotheksverwaltung, Metadatensuche und Konvertierung werden weiterentwickelt. Prüfe Konvertierungsergebnisse mit deinem Kindle-Modell und typischen EPUB-Dateien.
+Luma ist ein früher Prototyp. Bibliotheksverwaltung, Metadatensuche und Konvertierung werden weiterentwickelt. Prüfe Konvertierungsergebnisse mit deinem Kindle-Modell und typischen EPUB-Dateien.
 
 * * *
 
 ## 📄 Lizenz
 
-Lesehafen wird unter der **MIT-Lizenz** veröffentlicht. Den vollständigen Text findest du in [LICENSE](https://github.com/wildcardcharacter/Lesehafen/blob/main/LICENSE).
+Luma wird unter der **MIT-Lizenz** veröffentlicht. Den vollständigen Text findest du in [LICENSE](https://github.com/wildcardcharacter/Luma/blob/main/LICENSE).
 
 Der enthaltene Epub3-Kindle-Konverter steht ebenfalls unter MIT-Lizenz. Lizenz- und Drittanbieterhinweise liegen im tools-Ordner und sind in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) zusammengefasst.
 
@@ -153,12 +156,12 @@ Der enthaltene Epub3-Kindle-Konverter steht ebenfalls unter MIT-Lizenz. Lizenz- 
 ## 🔗 Links
 
 - 🌐 **Website:** [wildcardcharacter.github.io](https://wildcardcharacter.github.io)
-- 💻 **GitHub:** [wildcardcharacter/Lesehafen](https://github.com/wildcardcharacter/Lesehafen)
+- 💻 **GitHub:** [wildcardcharacter/Luma](https://github.com/wildcardcharacter/Luma)
 - ☕ **Support:** [buymeacoffee.com/wildcardcharacter](https://buymeacoffee.com/wildcardcharacter)
 
 * * *
 
-### ⚓ Lesehafen
+### Luma
 
 **Deine Bücher. Deine Ordnung. Dein Kindle.**
 

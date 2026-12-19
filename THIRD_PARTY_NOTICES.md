@@ -1,6 +1,6 @@
 # Third-party notices
 
-Lesehafen includes the Windows x64 executable tools/epub3-kindle.exe from Epub3-Kindle v0.5.4.
+Luma includes the Windows x64 executable tools/epub3-kindle.exe from Epub3-Kindle v0.5.4.
 
 - Project: https://github.com/cbz-tools/Epub3-Kindle
 - Release: https://github.com/cbz-tools/Epub3-Kindle/releases/tag/v0.5.4
