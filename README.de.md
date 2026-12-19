@@ -23,6 +23,22 @@ Die Bibliotheksdateien bleiben auf deinem PC. Calibre wird nicht benötigt.
 
 * * *
 
+## 🖼️ Screenshots
+
+### Hauptfenster
+
+<p align="center">
+  <img src="assets/screenshots/main_window_deu.png" width="900" alt="Luma-Hauptfenster mit deutscher Oberfläche und Beispielbibliothek">
+</p>
+
+### Über Luma
+
+<p align="center">
+  <img src="assets/screenshots/about_window_deu.png" width="460" alt="Über-Dialog von Luma auf Deutsch">
+</p>
+
+* * *
+
 ## 🚀 Funktionen
 
 - EPUB-, PDF-, MOBI-, AZW3- und TXT-Dateien in die Bibliothek aufnehmen.
@@ -114,9 +130,14 @@ Calibre und zusätzliche PowerShell-Module werden nicht benötigt.
 
     Luma/
     ├── assets/
-    │   └── logo/
-    │       ├── luma-icon.png
-    │       └── luma-icon.ico
+    │   ├── logo/
+    │   │   ├── luma-icon.png
+    │   │   └── luma-icon.ico
+    │   └── screenshots/
+    │       ├── main_window_deu.png
+    │       ├── main_window_eng.png
+    │       ├── about_window_deu.png
+    │       └── about_window_eng.png
     ├── tools/epub3-kindle.exe
     ├── Luma.ps1
     ├── Start-Luma.bat

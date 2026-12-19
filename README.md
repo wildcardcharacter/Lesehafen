@@ -23,6 +23,22 @@ The library files remain on your computer. Luma does not require Calibre.
 
 * * *
 
+## 🖼️ Screenshots
+
+### Main window
+
+<p align="center">
+  <img src="assets/screenshots/main_window_eng.png" width="900" alt="Luma main window with the English interface and sample library">
+</p>
+
+### About Luma
+
+<p align="center">
+  <img src="assets/screenshots/about_window_eng.png" width="460" alt="Luma About dialog in English">
+</p>
+
+* * *
+
 ## 🚀 Features
 
 - Import EPUB, PDF, MOBI, AZW3 and TXT files into your library.
@@ -114,9 +130,14 @@ No separate Calibre installation or PowerShell modules are required.
 
     Luma/
     ├── assets/
-    │   └── logo/
-    │       ├── luma-icon.png
-    │       └── luma-icon.ico
+    │   ├── logo/
+    │   │   ├── luma-icon.png
+    │   │   └── luma-icon.ico
+    │   └── screenshots/
+    │       ├── main_window_deu.png
+    │       ├── main_window_eng.png
+    │       ├── about_window_deu.png
+    │       └── about_window_eng.png
     ├── tools/epub3-kindle.exe
     ├── Luma.ps1
     ├── Start-Luma.bat
